@@ -1,0 +1,72 @@
+{
+    "person": {
+        "name": "Jan Kowalski",
+        "role": "Informatyk – administrator sieci i wsparcie techniczne",
+        "contacts": [
+            { "label": "E-mail", "text": "jan.kowalski@gmail.com", "href": "mailto:jan.kowalski@gmail.com" },
+            { "label": "Telefon", "text": "+48 123 456 789", "href": "tel:+48123456789" },
+            { "label": "GitHub", "text": "github.com/jankowalski", "href": "https://github.com/jankowalski" }
+        ]
+    },
+    "about": "Jestem studentem informatyki z praktycznym doświadczeniem w administracji sieciami komputerowymi i obsłudze helpdesku. Interesuję się cyberbezpieczeństwem oraz sztuczną inteligencją. Cenię rzetelność, samodzielność i ciągły rozwój.",
+    "education": [
+        {
+            "title": "Informatyka – studia I stopnia",
+            "place": "Politechnika Olsztyńska",
+            "from": "2024-10",
+            "fromLabel": "2024",
+            "to": null,
+            "toLabel": "obecnie",
+            "description": "Specjalność: sieci komputerowe i bezpieczeństwo systemów."
+        },
+        {
+            "title": "Technikum Informatyczne",
+            "place": "Zespół Szkół Informatycznych w Olsztynie",
+            "from": "2020-09",
+            "fromLabel": "2020",
+            "to": "2024-06",
+            "toLabel": "2024",
+            "description": "Tytuł technika informatyka (kwalifikacje INF.02 i INF.03)."
+        }
+    ],
+    "experience": [
+        {
+            "title": "Informatyk",
+            "place": "Szpital Olsztyn",
+            "from": "2025-08",
+            "fromLabel": "sierpień 2025",
+            "to": null,
+            "toLabel": "obecnie",
+            "tasks": [
+                "administracja siecią lokalną i urządzeniami sieciowymi",
+                "diagnostyka i naprawa sprzętu komputerowego",
+                "konfiguracja drukarek i wsparcie pakietu Microsoft Office",
+                "obsługa zgłoszeń helpdesk",
+                "dbanie o zgodność z RODO"
+            ]
+        },
+        {
+            "title": "Praktykant – wsparcie IT",
+            "place": "XYZ Software sp. z o.o.",
+            "from": "2023-07",
+            "fromLabel": "lipiec",
+            "to": "2023-08",
+            "toLabel": "sierpień 2023",
+            "tasks": [
+                "instalacja i konfiguracja systemów Windows i Linux",
+                "przygotowywanie stanowisk pracy dla nowych pracowników"
+            ]
+        }
+    ],
+    "skills": [
+        { "category": "Sieci komputerowe", "items": ["TCP/IP", "VLAN", "DHCP", "DNS", "VPN"] },
+        { "category": "Systemy", "items": ["Windows", "Linux (Debian, Ubuntu)", "Proxmox"] },
+        { "category": "Programowanie", "items": ["Python", "JavaScript", "HTML"] },
+        { "category": "Bezpieczeństwo", "items": ["zapory sieciowe", "kopie zapasowe", "RODO"] },
+        { "category": "Narzędzia", "items": ["Git", "Docker", "Microsoft 365"] }
+    ],
+    "languages": [
+        { "name": "Angielski", "level": "B2" },
+        { "name": "Niemiecki", "level": "A2" }
+    ]
+}
